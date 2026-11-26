@@ -17,6 +17,8 @@ A professional portfolio presenting my research, software and hardware projects,
 | Page | What to explore |
 | --- | --- |
 | [Overview](https://canyazicioglu.com) | Research in hardware-based cryptographic reverse firewalls, selected projects, professional experience and education |
+| [Research](https://canyazicioglu.com/research.html) | Current research, manuscript statuses, technical report and study limitations |
+| [CV](https://canyazicioglu.com/Can_Yazicioglu_CV.pdf) | Comprehensive CV updated 26 November 2026 |
 | [Reports](https://canyazicioglu.com/reports.html) | Internship reports from Turkish Technology, Knightsbridge Clinic and Hospital, and Akerio.ai |
 | [To Whom It May Concern](https://canyazicioglu.com/recommendations.html) | Signed recommendation letters linked to their original LinkedIn attachments |
 
