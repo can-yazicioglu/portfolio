@@ -12,4 +12,26 @@ const observer = new IntersectionObserver(entries => {
   }
 }, { rootMargin: '-10% 0px -60% 0px', threshold: 0 });
 sections.forEach(section => observer.observe(section));
-document.querySelector('#year').textContent = new Date().getFullYear();
+const year = document.querySelector('#year');
+if (year) year.textContent = new Date().getFullYear();
+const menuToggle = document.querySelector('.menu-toggle');
+const navigation = document.querySelector('#navigation');
+if (menuToggle && navigation) {
+  menuToggle.addEventListener('click', () => {
+    const open = menuToggle.getAttribute('aria-expanded') !== 'true';
+    menuToggle.setAttribute('aria-expanded', String(open));
+    navigation.classList.toggle('open', open);
+  });
+  navigation.addEventListener('click', event => {
+    if (event.target.closest('a')) {
+      navigation.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      navigation.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
